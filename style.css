@@ -1,0 +1,59 @@
+/* ===== BODY & BACKGROUND ===== */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background-image: url('background.jpg');  /* your image */
+  background-size: cover;      /* fit whole screen */
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  min-height: 100vh;
+}
+
+/* DARK OVERLAY FOR READABILITY */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  z-index: -1;
+}
+
+/* ===== NAVIGATION BUTTONS ===== */
+.nav {
+  margin: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  margin: 5px;
+  background-color: #ff4c4c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff1c1c;
+  transform: scale(1.05);
+}
+
+/* ===== HEADINGS & TEXT ===== */
+h1 {
+  font-size: 50px;
+  margin-top: 50px;
+  text-shadow: 2px 2px 5px black;
+}
+
+p {
+  font-size: 20px;
+  margin: 20px auto;
+  max-width: 700px;
+  text-shadow: 1px 1px 3px black;
+}
